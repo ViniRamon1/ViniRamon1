@@ -6,7 +6,7 @@
 
 BRISA Tecnologia · Ciência da Computação (UFCA) · Juazeiro do Norte, CE 🇧🇷
 
-<p><a href="https://www.linkedin.com/in/viniramon1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8+PC9zdmc+" alt="LinkedIn"/></a>&nbsp;<a href="mailto:viniciusramonn007@gmail.com"><img src="https://img.shields.io/badge/E--mail-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="E-mail"/></a>&nbsp;<img src="https://img.shields.io/badge/Remoto-disponível_para_conversar-161B22?style=flat-square&labelColor=238636" alt="Remoto"/></p>
+<p><a href="https://viniciusramon.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-viniciusramon.vercel.app-161B22?style=flat-square&labelColor=5A45F2&logo=vercel&logoColor=white" alt="Portfólio"/></a>&nbsp;<a href="https://www.linkedin.com/in/viniramon1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8+PC9zdmc+" alt="LinkedIn"/></a>&nbsp;<a href="mailto:viniciusramonn007@gmail.com"><img src="https://img.shields.io/badge/E--mail-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="E-mail"/></a>&nbsp;<img src="https://img.shields.io/badge/Remoto-disponível_para_conversar-161B22?style=flat-square&labelColor=238636" alt="Remoto"/></p>
 
 </div>
 
@@ -14,22 +14,16 @@ BRISA Tecnologia · Ciência da Computação (UFCA) · Juazeiro do Norte, CE �
 
 ### Sobre
 
-Construo **APIs REST** em **Java 21/Spring Boot 3** e **C#/ASP.NET Core (.NET 8)**, com front-end em **React/Next.js** e **Vue.js**. Gosto da parte que costuma ficar para depois: **testes automatizados, CI/CD, segurança e LGPD**. Hoje também uso **IA generativa no dia a dia de desenvolvimento** e estudo **agentes e sistemas multiagente**.
+Oi! Sou desenvolvedor full stack na **BRISA Tecnologia** e estou terminando Ciência da Computação na UFCA. Desenho sistemas do banco de dados à interface e cuido da parte que costuma ficar para depois: **testes, migrações e segurança**. No dia a dia alterno entre **Spring Boot, .NET, Vue e React**, e uso **IA generativa** como ferramenta de engenharia, não como atalho.
 
-<table>
-  <tr>
-    <td align="center" width="25%"><h3>~1.950</h3><sub>testes automatizados nos<br/>projetos pessoais (unit + e2e)</sub></td>
-    <td align="center" width="25%"><h3>86</h3><sub>endpoints REST no ProjectFlow,<br/>desenvolvido sozinho</sub></td>
-    <td align="center" width="25%"><h3>2.7 → 3.5</h3><sub>migração Spring Boot<br/>e Java 17 → 21</sub></td>
-    <td align="center" width="25%"><h3>206</h3><sub>pull requests no<br/>Arbo Academy (API + web)</sub></td>
-  </tr>
-</table>
+### O que eu faço
 
-### Em foco agora
-
-- 🤖 **IA aplicada ao desenvolvimento** — Claude Code no fluxo diário; agentes com **LangChain/LangGraph** e multiagentes com **CrewAI** e **AutoGen**
-- ☕ **Java moderno** — Spring Boot 3.5, Spring Security 6, Jakarta EE, SpringDoc
-- 🧪 **Qualidade** — Playwright, Jest/Vitest, JUnit 5 + Mockito, teste de carga com k6
+- 🔌 **APIs REST que aguentam crescer**: Java/Spring Boot, ASP.NET Core e NestJS, com paginação, filtros, exportação e OpenAPI
+- ☕ **Migrações sem parar o produto**: sistemas levados para Java 21 e Spring Boot 3 (javax → jakarta, Spring Security 6, dependências corrigidas)
+- 🧪 **Testes como rede de segurança**: unitários, integração e E2E no pipeline (JUnit, Mockito, Jest, Vitest, Playwright)
+- 🖥️ **Interfaces web e mobile**: React, Next.js, Vue, PWAs em tempo real e React Native
+- 🔒 **Segurança e privacidade**: LGPD, proteção de dados pessoais, rate limit, OAuth e AWS Cognito
+- 🤖 **IA no fluxo de trabalho**: Claude Code no dia a dia; agentes com LangGraph, CrewAI e AutoGen
 
 ---
 
@@ -46,51 +40,38 @@ Construo **APIs REST** em **Java 21/Spring Boot 3** e **C#/ASP.NET Core (.NET 8)
 
 ---
 
-### Experiência
+### Trajetória
 
-**Desenvolvedor Full Stack — BRISA Tecnologia** · <sub>ago/2025 – atual · remoto</sub>
+**Desenvolvedor Full Stack — BRISA Tecnologia** · <sub>2025 – hoje · remoto</sub>
+Produtos web e mobile de ponta a ponta: APIs em Spring Boot e .NET, telas em Vue e React, um app React Native, a migração de uma API para Java 21 e Spring Boot 3, testes E2E no pipeline do Azure DevOps e correções de segurança e privacidade.
 
-- Migração de API do **Spring Boot 2.7 → 3.5** e **Java 17 → 21** (`javax` → `jakarta`, Spring Security 6, SpringDoc), corrigindo regressões e vulnerabilidades de dependências
-- Módulo de **Política de Privacidade** com aceite obrigatório (Spring Boot + Vue.js): versionamento, interceptor que bloqueia a área administrativa até o aceite e **41 testes** com JUnit 5 + Mockito
-- Sistema **LMS em C#/.NET 8** em camadas: editais no **AWS S3**, certificados em PDF gerados no servidor e CRUD de projetos acadêmicos
-- APIs Spring Boot com paginação via **JPA Specification**, exportação CSV/XLSX e telas Vue.js em **4 idiomas**
-- **PWAs em React/TypeScript** com WebSocket e app **React Native** (MVVM, SQLite) com testes Jest
-- **Testes E2E com Playwright** integrados ao pipeline do **Azure DevOps**
-- Segurança: rate limit de OTP, prevenção de duplicatas no **AWS Cognito** e correção de exposição de dados pessoais
-
-**Bolsista Desenvolvedor (PAP) — UFCA / CCSA** · <sub>jun/2023 – jan/2024</sub>
-
-- Customização do **SIGAA (Java/JSF)**, consultas SQL para indicadores acadêmicos (evasão, retenção, sucesso) e ambientes **Docker** com Maven/Gradle
+**Bolsista desenvolvedor — UFCA / CCSA** · <sub>2023</sub>
+Customização do SIGAA (Java/JSF), automação de rotinas administrativas e consultas SQL para indicadores acadêmicos.
 
 ---
 
-### Projetos em destaque
+### Projetos
 
-#### 📊 ProjectFlow — gestão de projetos inspirada no MS Project <sub>· privado</sub>
+#### 📊 ProjectFlow — gestão de projetos inspirada no MS Project <sub>· código privado</sub>
 
-`Next.js 14` `NestJS` `PostgreSQL` `Prisma` `Redis` `Turborepo` `GitHub Actions`
+Um sistema full stack que construí sozinho para entender, na prática, como funciona um motor de cronograma.
 
-- Motor de cronograma com dependências **FS/SS/FF/SF** e lag, recálculo em cascata, detecção de ciclos e **caminho crítico (CPM)**
-- **Gantt sobre Canvas API** sem biblioteca externa; indicadores de **Valor Agregado** (SPI, CPI, EAC) e Curva S
-- **RBAC**, OAuth 2.0 (Google e Microsoft), refresh token no Redis, rate limiting e Helmet/CSP
-- CI com lint, typecheck, build e **163 testes unitários + 20 e2e** contra PostgreSQL e Redis reais
+`Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `GitHub Actions`
 
-#### 🎓 Arbo Academy — plataforma educacional full stack <sub>· em desenvolvimento</sub>
-
-`NestJS` `MongoDB` `React` `TypeScript` `Jest` `k6`
-
-- **Multi-tenant** com isolamento entre escolas e guard de escopo em todas as rotas
-- Adequação à **LGPD**: consentimento, trilha de auditoria, portabilidade, criptografia de CPF e expurgo por retenção
-- **Vestibular Online** ponta a ponta, validado com teste de carga **k6**
-- Suíte de testes levada de 23 specs vazios para **~1.400 unitários e ~370 e2e**
+- Dependências entre tarefas com recálculo em cascata e **caminho crítico**
+- **Gráfico de Gantt** desenhado direto na Canvas API
+- Indicadores de **valor agregado** e curva S
+- Controle de acesso por papéis, OAuth e CI com testes de ponta a ponta
 
 #### 🧭 [UFCA Connect](https://github.com/ViniRamon1/ufca-connect) — engenharia de requisitos e UX <sub>· [documentação](https://viniramon1.github.io/ufca-connect/) · [protótipo](https://viniramon1.github.io/ufca-connect/prototipo/)</sub>
 
+Uma plataforma acadêmica que junta, num só lugar, o que hoje está espalhado entre planilhas, formulários, e-mail e WhatsApp.
+
 `Engenharia de Requisitos` `IHC` `BPMN` `Gherkin` `Prototipação`
 
-- Plataforma acadêmica que substitui seis ferramentas dispersas (planilhas, formulários, e-mail, WhatsApp) por um só lugar
-- Da pesquisa com usuários (entrevistas, 6 personas, jornada) a **40 user stories** com critérios em Gherkin e matriz de rastreabilidade
-- Protótipo de alta fidelidade com **21 telas**, validado com inspeção heurística e teste com 10 usuários — **SUS 91,25**
+- Pesquisa com usuários, personas e jornada
+- User stories com critérios de aceite em Gherkin
+- Protótipo de alta fidelidade navegável, validado em teste de usabilidade
 
 <details>
 <summary><b>Projetos acadêmicos</b></summary>
