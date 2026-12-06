@@ -63,6 +63,17 @@ Um sistema full stack que construí sozinho para entender, na prática, como fun
 - Indicadores de **valor agregado** e curva S
 - Controle de acesso por papéis, OAuth e CI com testes de ponta a ponta
 
+#### 🎓 Arbo Educa — plataforma educacional full stack <sub>· código privado · em desenvolvimento</sub>
+
+Uma plataforma educacional que venho evoluindo na API e no front-end: várias escolas na mesma base, cada uma com seus dados isolados.
+
+`NestJS` `MongoDB` `React` `TypeScript` `Jest` `GitHub Actions` `k6`
+
+- Isolamento entre escolas (**multi-tenant**), com guard de escopo em todas as rotas
+- Adequação à **LGPD**: consentimento, trilha de auditoria, portabilidade e criptografia de dados pessoais
+- **Vestibular online** com fila no front-end que não deixa resposta se perder, validado com teste de carga
+- CI com testes unitários e de ponta a ponta sobre MongoDB real
+
 #### 🧭 [UFCA Connect](https://github.com/ViniRamon1/ufca-connect) — engenharia de requisitos e UX <sub>· [documentação](https://viniramon1.github.io/ufca-connect/) · [protótipo](https://viniramon1.github.io/ufca-connect/prototipo/)</sub>
 
 Uma plataforma acadêmica que junta, num só lugar, o que hoje está espalhado entre planilhas, formulários, e-mail e WhatsApp.
