@@ -52,7 +52,7 @@ Customização do SIGAA (Java/JSF), automação de rotinas administrativas e con
 
 ### Projetos
 
-#### 📊 ProjectFlow — gestão de projetos inspirada no MS Project <sub>· código privado</sub>
+#### 📊 [ProjectFlow](https://projectflow-demo-topaz.vercel.app) — gestão de projetos inspirada no MS Project <sub>· [testar a demo](https://projectflow-demo-topaz.vercel.app) · código privado</sub>
 
 Um sistema full stack que construí sozinho para entender, na prática, como funciona um motor de cronograma.
 
